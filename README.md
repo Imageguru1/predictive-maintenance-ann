@@ -93,6 +93,33 @@ This project is intended as a learning and experimentation project. The AI4I dat
 
 The train-test split and preprocessing strategy will be documented alongside subsequent experiments.
 
+### Day 2 — Preprocessing and Classical ML Baselines
+
+**Highlights:**
+
+- Implemented a reusable preprocessing pipeline using Scikit-learn.
+- Applied median imputation and StandardScaler to numerical features.
+- Applied one-hot encoding to categorical features.
+- Implemented Logistic Regression as a baseline classifier.
+- Implemented Random Forest for nonlinear classification.
+- Evaluated models using Accuracy, Precision, Recall, F1-score, ROC-AUC and PR-AUC.
+- Generated confusion matrices and ROC/Precision-Recall curves.
+- Performed five-fold stratified cross-validation.
+- Analyzed Random Forest feature importance.
+
+**Key Learnings:**
+
+- Scikit-learn Pipeline and ColumnTransformer.
+- Logistic Regression and sigmoid probability estimation.
+- Random Forest and ensemble learning.
+- Class imbalance and class-weight handling.
+- Confusion matrix interpretation.
+- ROC-AUC versus PR-AUC.
+- Cross-validation and model generalization.
+- Feature importance and model comparison.
+
+**Next:** Day 3 — Artificial Neural Network implementation using PyTorch.
+
 ## Author
 
 Gurava Reddy
