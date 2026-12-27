@@ -48,19 +48,22 @@ Individual failure-mode columns are excluded from the input features to avoid ta
 
 ## Project Structure
 
-```text
-predictive-maintenance-ann/
-│
+01-predictive-maintenance-ann/
 ├── data/
 ├── notebooks/
-│   └── 01_predictive_maintenance_eda.ipynb
-├── results/
+│   ├── 01_predictive_maintenance_eda.ipynb
+│   ├── 02_predictive_maintenance_baselines.ipynb
+│   ├── 03_model_improvement_and_tuning.ipynb
+│   └── 04_final_model_and_evaluation.ipynb
 ├── models/
+│   ├── predictive_maintenance_model.joblib
+│   └── decision_threshold.json
+├── results/
+│   └── confusion_matrix.png
 ├── src/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-```
 
 ## Technologies Used
 
@@ -136,6 +139,39 @@ The train-test split and preprocessing strategy will be documented alongside sub
 - Feature importance and model interpretability.
 
 **Next:** Final model selection, threshold analysis and project documentation.
+## Day 4 – Final Model Evaluation and Project Completion
+
+### Work completed
+- Created a separate fitting and validation split.
+- Performed Random Forest hyperparameter tuning using RandomizedSearchCV.
+- Used validation data for classification threshold analysis.
+- Retrained the selected model using the complete training dataset.
+- Evaluated the final model on the held-out test set.
+- Saved the complete preprocessing and prediction pipeline using Joblib.
+- Saved the classification threshold separately.
+- Tested inference on a new machine observation.
+
+### Evaluation
+The final model was evaluated using:
+- Precision
+- Recall
+- F1-score
+- Average Precision (PR-AUC)
+- ROC-AUC
+- Confusion Matrix
+
+### Key learnings
+- Model selection and hyperparameter optimization.
+- Validation-based threshold selection.
+- Precision-recall trade-offs in predictive maintenance.
+- Model persistence and reproducible inference pipelines.
+
+### Dataset limitation
+The AI4I 2020 dataset is synthetic. Its evaluation results should not be interpreted as evidence of performance in a real industrial environment.
+
+### Project status
+Project 1 completed: Predictive Maintenance using Machine Learning.
+
 
 ## Author
 
