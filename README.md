@@ -119,6 +119,23 @@ The train-test split and preprocessing strategy will be documented alongside sub
 - Feature importance and model comparison.
 
 **Next:** Day 3 — Artificial Neural Network implementation using PyTorch.
+### Day 3 – Model Improvement and Hyperparameter Tuning
+
+**Completed work:**
+- Implemented Random Forest hyperparameter tuning using RandomizedSearchCV.
+- Used StratifiedKFold cross-validation.
+- Optimized the model using Average Precision.
+- Evaluated the tuned model on the held-out test set.
+- Analyzed the confusion matrix, classification report and ROC-AUC.
+- Investigated feature importance.
+
+**Key learnings:**
+- Understanding the impact of Random Forest hyperparameters.
+- Hyperparameter optimization and cross-validation.
+- Precision-recall trade-offs in imbalanced classification.
+- Feature importance and model interpretability.
+
+**Next:** Final model selection, threshold analysis and project documentation.
 
 ## Author
 
