@@ -1,0 +1,39 @@
+
+PREDICTIVE MAINTENANCE - FINAL MODEL EVALUATION
+================================================
+
+Model: Random Forest Classifier
+Dataset: AI4I 2020 Predictive Maintenance Dataset
+
+Selected Threshold: 0.3
+
+TEST SET METRICS
+----------------
+Accuracy: 0.9600
+Precision: 0.4538
+Recall: 0.8676
+F1 Score: 0.5960
+ROC-AUC: 0.9643
+Average Precision: 0.7842
+
+CONFUSION MATRIX
+----------------
+[[1861   71]
+ [   9   59]]
+
+CLASSIFICATION REPORT
+---------------------
+              precision    recall  f1-score   support
+
+           0       1.00      0.96      0.98      1932
+           1       0.45      0.87      0.60        68
+
+    accuracy                           0.96      2000
+   macro avg       0.72      0.92      0.79      2000
+weighted avg       0.98      0.96      0.97      2000
+
+
+LIMITATION
+----------
+AI4I 2020 is a synthetic dataset.
+These results do not establish real-world industrial performance.
