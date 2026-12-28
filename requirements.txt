@@ -4,5 +4,7 @@ matplotlib
 seaborn
 scikit-learn
 torch
+torchvision
 ucimlrepo
+joblib
 jupyter

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Data
+data/*
+!data/.gitkeep
+
+# Model artifacts
+models/**/*.joblib
+models/**/*.pth
+models/**/*.pt
+
+# Temporary files
+*.log
